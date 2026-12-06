@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vertical-rate-calculator.alrico.dev/sitemap.xml
